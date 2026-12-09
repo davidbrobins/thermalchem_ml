@@ -1,0 +1,6 @@
+axes.titlesize : 18
+axes.labelsize : 14
+lines.linewidth : 1
+lines.markersize : 2
+xtick.labelsize : 14
+ytick.labelsize : 14
